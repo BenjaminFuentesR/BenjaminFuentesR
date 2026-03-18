@@ -1,4 +1,9 @@
-## Hi there 👋
+# Hola! 👋
+
+Me presento soy Benjamín, estudiante de Ingeniería Civil Eléctrica en la Facultad de Ciencias Físicas y Matemáticas de la Universidad de Chile, con gran interés en la Ciencia de Datos, procesamiento de imágenes, y programación aplicada. 
+
+- 🌱 En este momento me encuentro realizando el Magister en Ciencia de Datos.
+- ⚡ Soy aficionado al desarrollo de videojuegos y al entorno que lo rodea.
 
 <!--
 **BenjaminFuentesR/BenjaminFuentesR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
